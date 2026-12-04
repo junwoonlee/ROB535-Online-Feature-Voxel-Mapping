@@ -1,0 +1,40 @@
+# outputs / generated files
+outputs/
+runs/
+results/
+logs/
+checkpoints/
+wandb/
+rerun/
+*.rrd
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+*.so
+
+# data / large artifacts
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.pickle
+*.bin
+*.bag
+*.db3
+*.mcap
+
+# system/editor
+.DS_Store
+.vscode/
+.idea/
+
+# local datasets / third-party checkouts
+data/
+third_party/
